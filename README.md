@@ -1,3 +1,5 @@
+
+
 # Midjourney Captcha Bot
 
 [中文](./README.zh-CN.md)
@@ -33,7 +35,6 @@ pip install git+https://github.com/dolfies/discord.py-self.git
     # YesCaptcha
     python server.py --solver-type=playwright --yescaptcha-key=3c21....3221
     # 2Captcha
-    python server.py --solver-type=playwright --2captcha-key=3c21....3221
+    python server.py --solver-type=playwright --twocaptcha-key=3c21....3221
     ```
 4. For more args, run `python server.py --help`;
-
